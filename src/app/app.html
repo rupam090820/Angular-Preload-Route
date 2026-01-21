@@ -1,0 +1,23 @@
+<!-- For Role based Route preload-->
+<Select (change)="changeRole($event)">
+  <option value="" selected disabled>Select User Role</option>
+  <option value="Admin">Admin</option>
+  <option value="User">User</option>
+  <option value="ReportViewer">REPORT_VIEWER</option>
+</Select>
+
+<div class="buttonCSS">
+  <button [routerLink]="['/dashboard']">Dashboard</button>
+  <button [routerLink]="['/about']">about</button>
+  <button [routerLink]="['/profile']">profile</button>
+  <button [routerLink]="['/userProfile']">userProfile</button>
+  <button [routerLink]="['/events']">Events</button>
+  <br />
+  <button (click)="loadEventsRouteChunk('events')">Load Events Module</button>
+  <button (click)="loadDashboardChunk('dashboard')">Load Dashboard</button>
+  <button (click)="loadAllChunks()">Load All Routes</button>
+</div>
+
+<div style="border: 2px solid red; margin: 10px">
+  <router-outlet> </router-outlet>
+</div>

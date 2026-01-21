@@ -1,0 +1,11 @@
+.buttonCSS > button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+  margin-top: 10px;
+}
